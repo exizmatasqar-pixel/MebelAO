@@ -31,15 +31,24 @@ button[aria-pressed=true]{background:var(--acc);color:#fff;border-color:var(--ac
 <script src="https://telegram.org/js/telegram-web-app.js" async onload="try{Telegram.WebApp.ready();Telegram.WebApp.expand()}catch(e){}"></script>
 <script>
 (function(){
- var TH=[{"id": "walnut", "name": "Oq + yong'oq", "lo": "#6e4a32", "lo_wood": true, "up": "#f2efe9", "top": "#efece6", "top_wood": false, "handle": "#1c1c1c"}, {"id": "sage", "name": "Shalfey yashil", "lo": "#7f9180", "lo_wood": false, "up": "#efe9dd", "top": "#c9a27a", "top_wood": true, "handle": "#b08a4e"}, {"id": "graphite", "name": "Grafit", "lo": "#3a3d42", "lo_wood": false, "up": "#d9d7d3", "top": "#f1f0ed", "top_wood": false, "handle": "#111111"}, {"id": "navy", "name": "To'q ko'k + oq", "lo": "#2c3e57", "lo_wood": false, "up": "#f4f3ef", "top": "#f1f0ed", "top_wood": false, "handle": "#c8a35a"}, {"id": "cream", "name": "Krem + oltin", "lo": "#e6dccb", "lo_wood": false, "up": "#f3eee4", "top": "#5a5550", "top_wood": false, "handle": "#b8934a"}, {"id": "white", "name": "To'liq oq", "lo": "#f3f2ee", "lo_wood": false, "up": "#f3f2ee", "top": "#c9a27a", "top_wood": true, "handle": "#222222"}];
+ var TH=[{"id": "walnut", "name": "Oq + yong'oq", "lo": "#6e4a32", "lo_wood": true, "up": "#f2efe9", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#1c1c1c"}, {"id": "sage", "name": "Shalfey yashil", "lo": "#7f9180", "lo_wood": false, "up": "#efe9dd", "up_wood": false, "top": "#c9a27a", "top_wood": true, "handle": "#b08a4e"}, {"id": "graphite", "name": "Grafit", "lo": "#3a3d42", "lo_wood": false, "up": "#d9d7d3", "up_wood": false, "top": "#f1f0ed", "top_wood": false, "handle": "#111111"}, {"id": "navy", "name": "To'q ko'k + oq", "lo": "#2c3e57", "lo_wood": false, "up": "#f4f3ef", "up_wood": false, "top": "#f1f0ed", "top_wood": false, "handle": "#c8a35a"}, {"id": "cream", "name": "Krem + oltin", "lo": "#e6dccb", "lo_wood": false, "up": "#f3eee4", "up_wood": false, "top": "#5a5550", "top_wood": false, "handle": "#b8934a"}, {"id": "white", "name": "To'liq oq", "lo": "#f3f2ee", "lo_wood": false, "up": "#f3f2ee", "up_wood": false, "top": "#c9a27a", "top_wood": true, "handle": "#222222"}, {"id": "greige", "name": "Kashemir (greige)", "lo": "#b7aea2", "lo_wood": false, "up": "#f3f1ec", "up_wood": false, "top": "#e9e5de", "top_wood": false, "handle": "#2a2a2a"}, {"id": "mocha", "name": "Mokko", "lo": "#a47864", "lo_wood": false, "up": "#efe7df", "up_wood": false, "top": "#f2efe9", "top_wood": false, "handle": "#3b2f2a"}, {"id": "olive", "name": "Zaytun yashil", "lo": "#6b6f4b", "lo_wood": false, "up": "#ece7da", "up_wood": false, "top": "#c9a27a", "top_wood": true, "handle": "#b08a4e"}, {"id": "forest", "name": "O'rmon yashil + dub", "lo": "#2f4a3a", "lo_wood": false, "up": "#e9e4d8", "up_wood": false, "top": "#b58457", "top_wood": true, "handle": "#c9a25a"}, {"id": "terracotta", "name": "Terrakota", "lo": "#b5654a", "lo_wood": false, "up": "#f1ebe3", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#222222"}, {"id": "blackwalnut", "name": "Qora mat + yong'oq", "lo": "#1f1f20", "lo_wood": false, "up": "#6e4a32", "up_wood": true, "top": "#2b2b2b", "top_wood": false, "handle": "#b8934a"}, {"id": "gloss", "name": "Oq yaltiroq + qora stol", "lo": "#fafafa", "lo_wood": false, "up": "#fafafa", "up_wood": false, "top": "#1e1f21", "top_wood": false, "handle": "#c0c0c0"}, {"id": "oak", "name": "Skandinav dub", "lo": "#c8a274", "lo_wood": true, "up": "#f4f2ee", "up_wood": false, "top": "#f1f0ed", "top_wood": false, "handle": "#222222"}, {"id": "powder", "name": "Changli pushti (pudra)", "lo": "#d8b4a8", "lo_wood": false, "up": "#f3ede8", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#b8934a"}, {"id": "petrol", "name": "Petrol (to'q firuza)", "lo": "#1f4e5a", "lo_wood": false, "up": "#efeae2", "up_wood": false, "top": "#c9a27a", "top_wood": true, "handle": "#c9a25a"}, {"id": "bordo", "name": "Bordo + krem", "lo": "#6d2232", "lo_wood": false, "up": "#efe6d6", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#b8934a"}, {"id": "concrete", "name": "Beton kulrang", "lo": "#8e8d89", "lo_wood": false, "up": "#f2f1ee", "up_wood": false, "top": "#5a5856", "top_wood": false, "handle": "#111111"}, {"id": "anthracite", "name": "Antrasit + dub", "lo": "#2e3134", "lo_wood": false, "up": "#b58457", "up_wood": true, "top": "#f1f0ed", "top_wood": false, "handle": "#111111"}, {"id": "sky", "name": "Pastel ko'k", "lo": "#9fb7c9", "lo_wood": false, "up": "#f4f3ef", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#d0d0d0"}, {"id": "lavender", "name": "Lavanda", "lo": "#b9a9c9", "lo_wood": false, "up": "#f4f2f6", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#c0c0c0"}, {"id": "mustard", "name": "Xantal + grafit", "lo": "#c99a2e", "lo_wood": false, "up": "#3a3d42", "up_wood": false, "top": "#f1f0ed", "top_wood": false, "handle": "#111111"}, {"id": "sand", "name": "Qum bej + yong'oq", "lo": "#d9c7ab", "lo_wood": false, "up": "#6e4a32", "up_wood": true, "top": "#efece6", "top_wood": false, "handle": "#222222"}, {"id": "choco", "name": "Shokolad + oq", "lo": "#4a3328", "lo_wood": false, "up": "#f3f1ec", "up_wood": false, "top": "#efece6", "top_wood": false, "handle": "#c9a25a"}];
  var LT={t:'drawers3',p:'oven',r:'sink',m:'dw',e:'doors2',b:'door1',x:'fridge',f:'filler'};
  var UT={b:'door1',e:'doors2',l:'lift2',h:'hood',q:'dryer',v:'vitrine',f:'filler'};
  try{
   var h=location.hash.slice(1).replace(/-/g,'+').replace(/_/g,'/');while(h.length%4)h+='=';
-  var j=JSON.parse(decodeURIComponent(escape(atob(h))));
-  var mods=function(a,T){return a.map(function(m){return {x:m[0],w:m[1],type:T[m[2]]}})};
+  var DEMO={"w":4600,"c":2800,"s":400,"u":900,"t":0,"l":[[400,400,"t"],[800,600,"p"],[1400,600,"t"],[2000,800,"r"],[2800,600,"m"],[3400,600,"e"],[4000,600,"x"]],"p":[[400,400,"b"],[800,600,"h"],[1400,600,"l"],[2000,800,"q"],[2800,600,"v"],[3400,600,"e"]]};
+  var j=h?JSON.parse(decodeURIComponent(escape(atob(h)))):DEMO;
+  var mods=function(a,T,k){return a.map(function(m){var o={x:m[0],w:m[1],type:T[m[2]]};if(k!==undefined)o.corner=k;return o})};
   var th=TH.slice();if(j.ct)th.push({id:'custom',name:"Mening rangim",lo:j.ct[0],lo_wood:false,up:j.ct[1],top:j.ct[2],top_wood:false,handle:'#1c1c1c'});
-  window.KITCHEN={wall:j.w,ceiling:j.c,start:j.s,up_h:j.u,theme:j.t%th.length,lows:mods(j.l,LT),ups:mods(j.p,UT),themes:th};
+  var RL={B:'back',L:'left',R:'right'},CK=['karusel','sehrli','oddiy'][j.k||0];
+  var walls,back,depth;
+  if(j.v===2){walls=j.W.map(function(w,i){var nz=function(v){return v===0?null:v};return {role:RL[w[0]],len:w[1],window:nz(w[2]),door:nz(w[3]),top:nz(w[4]),splash:nz(w[5]),cornice:nz(w[6]),corner_out:!!w[7],corner_in:i>0,lows:mods(w[8],LT,CK),ups:mods(w[9],UT)}});}
+  else{var lw=mods(j.l,LT),uw=mods(j.p,UT),xs=lw.filter(function(m){return m.type!=='fridge'});
+   var t0=Math.min.apply(null,xs.map(function(m){return m.x})),t1=Math.max.apply(null,xs.map(function(m){return m.x+m.w}));
+   var u0=Math.min.apply(null,uw.map(function(m){return m.x})),u1=Math.max.apply(null,uw.map(function(m){return m.x+m.w}));
+   walls=[{role:'back',len:j.w,top:[t0,t1],splash:[t0,t1],cornice:uw.length?[u0,u1]:null,lows:lw,ups:uw}];}
+  back=walls[0].len;var sl=0;walls.forEach(function(w){if(w.role==='back')back=w.len;else sl=Math.max(sl,w.len)});depth=Math.max(sl,3000)+600;
+  window.KITCHEN={wall:back,depth:depth,ceiling:j.c,up_h:j.u,theme:j.t%th.length,walls:walls,themes:th};
  }catch(e){document.addEventListener('DOMContentLoaded',function(){document.getElementById('load').textContent="Havola noto'g'ri yoki eskirgan. Botdan qayta 3D so'rang."});throw e}
 })();
 </script>
@@ -50,7 +59,7 @@ import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 const KD=window.KITCHEN;
-const L=KD.wall/1000,H=KD.ceiling/1000,W=3.6,START=KD.start/1000;
+const L=KD.wall/1000,H=KD.ceiling/1000,W=(KD.depth||3600)/1000,START=0;
 const THEMES=KD.themes;
 const cv=document.getElementById('c');
 const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});
@@ -86,9 +95,8 @@ const wl=new THREE.Mesh(new THREE.PlaneGeometry(L,H),wallM);wl.position.set(L/2,
 for(const [x,ry] of [[0,Math.PI/2],[L,-Math.PI/2]]){const sw=new THREE.Mesh(new THREE.PlaneGeometry(W,H),wallM);sw.rotation.y=ry;sw.position.set(x,H/2,W/2);sw.receiveShadow=true;S.add(sw)}
 const ceil=new THREE.Mesh(new THREE.PlaneGeometry(L,W),std({color:'#f2f1ee',roughness:0.95}));ceil.rotation.x=Math.PI/2;ceil.position.set(L/2,H,W/2);S.add(ceil);
 box(L,0.07,0.04,std({color:'#f4f3f0',roughness:0.6}),L/2,H-0.035,0.02);
-if(START>0.05){const pipeM=std({color:'#ececec',roughness:0.3});for(let i=0;i<3;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(0.012,0.012,1.6,10),pipeM);c.position.set(Math.min(START-0.08,0.15)+i*0.05,0.8,0.06);S.add(c)}}
 // ---- oshxona (umumiy quruvchi)
-let K=null,PARTS=[],openAll=false;
+let K=null,K0=null,PARTS=[],openAll=false;
 const D=0.58,PL=0.10,BH=0.86,TT=0.04,UY=1.45,UD=0.32,T=0.016;
 const UH=KD.up_h/1000;
 const inM=std({color:'#efece6',roughness:0.75});
@@ -149,22 +157,35 @@ function rack(x,w,y,z,d,g){box(w,0.006,0.006,railM,x,y,z-d/2,g);box(w,0.006,0.00
 
 
 const mm=v=>v/1000;
+function basket(w,h,d,x,y,z,g){box(w,0.006,d,railM,x,y,z,g);for(const sx of [-1,1])box(0.006,h,d,railM,x+sx*w/2,y+h/2,z,g);for(const sz of [-1,1])box(w,h,0.006,railM,x,y+h/2,z+sz*d/2,g)}
+function wallGroup(W){const G=new THREE.Group();const Lb=KD.wall/1000;
+ if(W.role==='left'){G.position.set(0,0,W.len/1000);G.rotation.y=Math.PI/2}
+ else if(W.role==='right'){G.position.set(Lb,0,0);G.rotation.y=-Math.PI/2}
+ return G}
 function build(t){
- if(K){S.remove(K);K.traverse(o=>{o.geometry?.dispose()})}
- K=new THREE.Group();S.add(K);PARTS=[];
+ if(K0){S.remove(K0);K0.traverse(o=>{o.geometry?.dispose()})}
+ K0=new THREE.Group();S.add(K0);PARTS=[];
  const loM=t.lo_wood?std({map:woodTex(t.lo),roughness:0.55}):std({color:t.lo,roughness:0.5});
- const upM=std({color:t.up,roughness:0.35});
+ const upM=t.up_wood?std({map:woodTex(t.up),roughness:0.5}):std({color:t.up,roughness:0.35});
  const topM=t.top_wood?std({map:woodTex(t.top),roughness:0.4}):std({map:marbleTex,roughness:0.25,color:t.top});
  const hM=std({color:t.handle,metalness:0.8,roughness:0.3});
  const steel=std({color:'#c9ccd0',metalness:0.9,roughness:0.25});
  const black=std({color:'#141414',roughness:0.15,metalness:0.2});
  const glassDoor=std({color:'#b9c4c6',transparent:true,opacity:0.35,roughness:0.05,metalness:0.1});
  const y=PL+0.005,fh=BH-PL-0.01,LH=BH-PL;
- const work=KD.lows.filter(m=>m.type!=='fridge');
- const x0=Math.min(...work.map(m=>mm(m.x))),x1=Math.max(...work.map(m=>mm(m.x+m.w)));
- box(x1-x0,PL,D-0.06,std({color:'#2a2a2a',roughness:0.6}),(x0+x1)/2,PL/2,(D-0.06)/2+0.01,K);
  const vd=(x,w,yy,h,m,n)=>{if(n===2){door(x,w/2,yy,h,D,m,'L',hM,yy+h-0.16);door(x+w/2,w/2,yy,h,D,m,'R',hM,yy+h-0.16)}else door(x,w,yy,h,D,m,'L',hM,yy+h-0.16)};
- for(const m of KD.lows){const x=mm(m.x),w=mm(m.w),cx=x+w/2;
+ for(const W of KD.walls){
+ K=wallGroup(W);K0.add(K);const LW=W.len/1000;
+ // deraza va eshik
+ if(W.window){const a=mm(W.window[0]),b=mm(W.window[1]);
+  const gl=new THREE.Mesh(new THREE.PlaneGeometry(b-a,1.2),std({color:'#cfe2f0',emissive:'#9fb8cc',emissiveIntensity:0.6,roughness:0.05}));gl.position.set((a+b)/2,1.5,0.004);K.add(gl);
+  const fr=std({color:'#fafafa',roughness:0.4});box(b-a,0.05,0.06,fr,(a+b)/2,0.9,0.03,K);box(b-a,0.05,0.06,fr,(a+b)/2,2.1,0.03,K);box(0.05,1.2,0.06,fr,a,1.5,0.03,K);box(0.05,1.2,0.06,fr,b,1.5,0.03,K);box(0.04,1.2,0.05,fr,(a+b)/2,1.5,0.03,K);
+  box(b-a+0.1,0.03,0.2,fr,(a+b)/2,0.88,0.1,K);}
+ if(W.door){const a=mm(W.door[0]),b=mm(W.door[1]);box(b-a,2.05,0.03,std({color:'#8f7a62',roughness:0.6}),(a+b)/2,1.025,0.015,K);
+  cyl(0.012,0.12,std({color:'#d9c08a',metalness:0.8,roughness:0.3}),b-0.08,1.0,0.05,K);}
+ {const pl=W.lows.filter(m=>m.type!=='fridge'&&m.type!=='void');if(pl.length){const p0=Math.min(...pl.map(m=>mm(m.x))),p1=Math.max(...pl.map(m=>mm(m.x+m.w)));
+  box(p1-p0,PL,D-0.06,std({color:'#2a2a2a',roughness:0.6}),(p0+p1)/2,PL/2,(D-0.06)/2+0.01,K)}}
+ for(const m of W.lows){const x=mm(m.x),w=mm(m.w),cx=x+w/2;
   if(m.type==='drawers3'){carcass(x,w,PL,LH,D);
    drawer(x,w,y,0.30,D,loM,hM,fPots,0.20);drawer(x,w,y+0.30,0.27,D,loM,hM,w>=0.5?fPlates:fSpice,0.31);drawer(x,w,y+0.57,fh-0.57,D,loM,hM,fCutlery);}
   else if(m.type==='oven'){carcass(x,w,PL,LH,D);
@@ -194,6 +215,23 @@ function build(t){
    bowls(x+Math.min(0.13,w/3),PL+0.41,0.3,4,K);if(w>=0.45)plates(x+w-0.16,PL+0.41,0.3,7,K,0.11);
    vd(x,w,y,fh,loM,m.type==='doors2'?2:1);}
   else if(m.type==='filler'){box(w-0.004,fh,0.018,loM,cx,y+fh/2,D+0.009,K);box(w,LH,D,inM,cx,PL+LH/2,D/2,K);box(w,PL,D-0.06,std({color:'#2a2a2a'}),cx,PL/2,(D-0.06)/2+0.01,K);}
+  else if(m.type==='cornerA'){carcass(x,w,PL,LH,D);
+   const ccx=x+0.45,ccz=0.45;
+   if(m.corner==='karusel'){for(const ly of [PL+0.06,PL+0.42]){const g=new THREE.Mesh(new THREE.CylinderGeometry(0.36,0.36,0.012,40,1,false,0,Math.PI*1.5),std({color:'#e9e7e2',roughness:0.4}));g.position.set(ccx,ly,ccz);g.castShadow=true;K.add(g);
+     const rim=new THREE.Mesh(new THREE.CylinderGeometry(0.365,0.365,0.03,40,1,true,0,Math.PI*1.5),railM);rim.position.set(ccx,ly+0.02,ccz);K.add(rim)}
+    cyl(0.012,0.62,railM,ccx,PL+0.02,ccz,K);pot(ccx+0.18,PL+0.07,0.25,K,0.1,0.14);pot(ccx+0.05,PL+0.07,0.12,K,0.09,0.12);bowls(ccx+0.2,PL+0.43,0.2,4,K);plates(ccx+0.05,PL+0.43,0.12,6,K,0.11);}
+   else{box(w-2*T,T,D-0.03,inM,x+w/2,PL+0.4,(D-0.03)/2+0.008,K);pot(x+0.55,PL+T,0.3,K,0.11,0.16);bowls(x+0.6,PL+0.41,0.3,4,K);}
+   door(x,0.3,y,fh,D,loM,'L',hM,y+fh-0.16);}
+  else if(m.type==='cornerB'){carcass(x,w,PL,LH,D);
+   if(m.corner!=='karusel'){box(w-2*T,T,D-0.03,inM,x+w/2,PL+0.4,(D-0.03)/2+0.008,K);plates(x+0.35,PL+0.41,0.3,6,K,0.11);}
+   door(x+0.6,0.3,y,fh,D,loM,'R',hM,y+fh-0.16);}
+  else if(m.type==='blind'){carcass(x,w,PL,LH,D);
+   box(0.6-0.004,fh,0.018,loM,x+0.7,y+fh/2,D+0.009,K);
+   for(const ly of [PL+0.08,PL+0.42]){basket(0.5,0.12,0.42,x+0.73,ly,0.26,K);pot(x+0.6,ly+0.01,0.26,K,0.08,0.1)}
+   const bd=door(x,0.4,y,fh,D,loM,'L',hM,y+fh-0.16);
+   for(const ly of [PL+0.08,PL+0.42]){basket(0.34,0.12,0.36,0.2,ly,-0.22,bd.g);bowls(0.12,ly+0.01,-0.22,3,bd.g);plates(0.28,ly+0.01,-0.22,4,bd.g,0.08)}
+   bd.g.traverse(o=>o.userData.part=bd);}
+  else if(m.type==='void'){}
   else if(m.type==='fridge'){const fx=x,fw=w,colH=Math.min(2.30,UY+UH),FD=0.6;
    carcass(fx,fw,0,colH,FD,{top:true});
    box(fw-2*T,0.02,FD,inM,cx,PL+1.25,FD/2,K);box(fw-2*T,0.02,FD,inM,cx,PL+1.88,FD/2,K);box(fw-2*T,PL,FD,std({color:'#2a2a2a'}),cx,PL/2,FD/2,K);
@@ -205,7 +243,7 @@ function build(t){
    for(let i=0;i<3;i++)cyl(0.03,0.26,std({color:['#2e6b3a','#e8e3d6','#a44'][i],roughness:0.3}),cx-0.18+i*0.08,PL+0.988,0.2,K,0.02);
    for(let k=0;k<2;k++)box(fw-2*T-0.03,0.25,0.48,std({color:'#dfeaf0',transparent:true,opacity:0.55}),cx,PL+1.27+0.15+k*0.29,0.27,K);
    if(colH-PL-1.88>0.15){plates(cx-0.1,PL+1.89+T,0.3,6,K,0.11);bowls(cx+0.12,PL+1.89+T,0.3,3,K);}
-   const hingeR=fx+fw/2>L/2;const hs=hingeR?'R':'L';const sgn=hingeR?-1:1;
+   const hingeR=fx+fw/2>LW/2;const hs=hingeR?'R':'L';const sgn=hingeR?-1:1;
    const fd=door(fx,fw,y,1.24,FD,loM,hs,hM,PL+1.0,1.5);
    for(const yy of [0.25,0.55,0.9])box(fw-0.08,0.08,0.08,std({color:'#e8eef0',transparent:true,opacity:0.6}),sgn*fw/2,y+yy,-0.04,fd.g);
    for(let i=0;i<3;i++)cyl(0.03,0.2,std({color:['#3b7d3b','#b33','#fff'][i]}),sgn*fw/2-0.12+i*0.12,y+0.25,-0.04,fd.g);
@@ -213,14 +251,26 @@ function build(t){
    door(fx,fw,y+1.25,0.62,FD,loM,hs,hM,PL+1.45,1.5);
    if(colH-PL-1.88>0.15)lift(fx,fw,PL+1.88,colH-PL-1.88,FD,upM,null);}
  }
- box(x1-x0+0.02,TT,0.62,topM,(x0+x1)/2,BH+TT/2,0.31,K);
- const bs=new THREE.Mesh(new THREE.PlaneGeometry(x1-x0,UY-BH-TT),std({map:marbleTex,roughness:0.15}));bs.position.set((x0+x1)/2,(BH+TT+UY)/2,0.004);bs.receiveShadow=true;K.add(bs);
+ {const lw=W.lows.filter(m=>m.type!=='void');if(lw.length){const a=mm(Math.min(...lw.map(m=>m.x))),b=mm(Math.max(...lw.map(m=>m.x+m.w)));
+   const hasF=x=>W.lows.some(m=>m.type==='fridge'&&Math.abs(mm(m.x)-x)<0.01||m.type==='fridge'&&Math.abs(mm(m.x+m.w)-x)<0.01);
+   if(a>0.02&&!(W.corner_in))box(0.018,BH-0.002,D+0.02,loM,a-0.009,BH/2,(D+0.02)/2,K);
+   if(b<LW-0.02&&!(W.corner_out))box(0.018,BH-0.002,D+0.02,loM,b+0.009,BH/2,(D+0.02)/2,K);}}
+ {const uw=W.ups;if(uw.length){const a=mm(Math.min(...uw.map(m=>m.x))),b=mm(Math.max(...uw.map(m=>m.x+m.w)));
+   if(a>0.02&&!W.corner_in)box(0.018,UH,UD+0.02,upM,a-0.009,UY+UH/2,(UD+0.02)/2,K);
+   if(b<LW-0.02&&!W.corner_out)box(0.018,UH,UD+0.02,upM,b+0.009,UY+UH/2,(UD+0.02)/2,K);
+   // deraza yonidagi uzilishlar ham yopiladi
+   const su=[...uw].sort((p,q)=>p.x-q.x);for(let i=1;i<su.length;i++){const e0=mm(su[i-1].x+su[i-1].w),s1=mm(su[i].x);if(s1-e0>0.05){box(0.018,UH,UD+0.02,upM,e0+0.009,UY+UH/2,(UD+0.02)/2,K);box(0.018,UH,UD+0.02,upM,s1-0.009,UY+UH/2,(UD+0.02)/2,K)}}}}
+ if(W.top){const t0=mm(W.top[0]),t1=mm(W.top[1])+(W.corner_out?0:0.01);box(t1-t0,TT,0.62,topM,(t0+t1)/2,BH+TT/2,0.31,K);}
+ if(W.splash){const s0=mm(W.splash[0]),s1=mm(W.splash[1]);const bs=new THREE.Mesh(new THREE.PlaneGeometry(s1-s0,UY-BH-TT),std({map:marbleTex,roughness:0.15}));bs.position.set((s0+s1)/2,(BH+TT+UY)/2,0.004);bs.receiveShadow=true;K.add(bs);}
  // yuqori
  const uy=UY+0.002,uh=UH-0.004;
  const ud=(x,w,m,n)=>{if(n===2){door(x,w/2,uy,uh,UD,m,'L',hM,UY+0.14);door(x+w/2,w/2,uy,uh,UD,m,'R',hM,UY+0.14)}else door(x,w,uy,uh,UD,m,'L',hM,UY+0.14)};
  const row=(x,w,fn,step)=>{const n=Math.max(1,Math.floor((w-0.06)/step));for(let i=0;i<n;i++)fn(x+0.03+step/2+i*step,i)};
- let ux0=1e9,ux1=-1e9;
- for(const m of KD.ups){const x=mm(m.x),w=mm(m.w),cx=x+w/2;ux0=Math.min(ux0,x);ux1=Math.max(ux1,x+w);
+ for(const m of W.ups){const x=mm(m.x),w=mm(m.w),cx=x+w/2;
+  if(m.type==='ucornerA'){carcass(x,w,UY,UH,UD,{top:true,shelves:[UY+UH/2]});row(x,0.28,(px,i)=>cup(px,UY+T,0.17,K,i%2?blueM:cupM),0.11);jar(x+0.45,UY+UH/2+0.008,0.17,K,spice[2],1.2);
+   door(x,0.28,uy,uh,UD,upM,'L',hM,UY+0.14);continue}
+  if(m.type==='ucornerB'){carcass(x,w,UY,UH,UD,{top:true,shelves:[UY+UH/2]});row(0.32,0.28,(px,i)=>glass(px,UY+T,0.17,K),0.11);
+   door(x+0.32,0.28,uy,uh,UD,upM,'R',hM,UY+0.14);continue}
   if(m.type==='door1'){carcass(x,w,UY,UH,UD,{top:true,shelves:[UY+UH*0.34,UY+UH*0.68]});
    row(x,w,(px,i)=>cup(px,UY+T,0.17,K,i%2?blueM:cupM),0.11);row(x,w,px=>glass(px,UY+UH*0.34+0.008,0.17,K),0.11);row(x,w,(px,i)=>jar(px,UY+UH*0.68+0.008,0.17,K,spice[i%6]),0.14);
    ud(x,w,upM,1);}
@@ -245,18 +295,21 @@ function build(t){
    ud(x,w,glassDoor,w>0.6?2:1);}
   else if(m.type==='filler'){box(w-0.004,uh,0.018,upM,cx,uy+uh/2,UD+0.009,K);box(w,UH,UD,inM,cx,UY+UH/2,UD/2,K);}
  }
- if(ux1>ux0){box(ux1-ux0,0.04,UD+0.01,upM,(ux0+ux1)/2,UY+UH+0.02,UD/2,K);
+ if(W.cornice){const ux0=mm(W.cornice[0]),ux1=mm(W.cornice[1]);box(ux1-ux0,0.04,UD+0.01,upM,(ux0+ux1)/2,UY+UH+0.02,UD/2,K);
   const led=new THREE.Mesh(new THREE.BoxGeometry(ux1-ux0-0.04,0.006,0.02),std({color:'#fff',emissive:'#ffe6c0',emissiveIntensity:2.2}));led.position.set((ux0+ux1)/2,UY-0.004,UD-0.05);K.add(led);}
+ }
 }
 // ---- yorug'lik
-const CX=KD.lows.length?(Math.min(...KD.lows.map(m=>m.x))+Math.max(...KD.lows.map(m=>m.x+m.w)))/2000:L/2;
+const CX=L/2;const DEP=(KD.depth||3600)/1000;
 S.add(new THREE.HemisphereLight('#ffffff','#a8a29a',0.55));
 const sun=new THREE.DirectionalLight('#fff4e4',1.4);sun.position.set(CX+1,4.5,3.4);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-L,right:L,top:4,bottom:-4});sun.shadow.bias=-0.0004;sun.target.position.set(CX,1,0);S.add(sun,sun.target);
 for(const f of [0.3,0.7]){const u=new THREE.PointLight('#ffe2b8',1.1,1.6,2);u.position.set(L*f,1.38,0.25);S.add(u)}
 const cl=new THREE.PointLight('#fff8ee',2.2,L+5,1.5);cl.position.set(CX,H-0.2,1.8);S.add(cl);
 // ---- ko'rinishlar
-const dist=Math.max(3.2,L*0.72)*(innerWidth<innerHeight?1.55:1);
-const V={main:[[CX+L*0.33,1.75,dist],[CX-0.2,1.2,0.2]],front:[[CX,1.45,dist+0.2],[CX,1.35,0]],inside:[[CX,1.6,Math.max(2.6,L*0.62)],[CX,1.05,0.2]],close:[[CX+0.3,1.55,1.5],[CX-0.4,1.0,0.2]]};
+const dist=Math.max(3.2,L*0.72,DEP*0.95)*(innerWidth<innerHeight?1.55:1);
+const MULTI=KD.walls&&KD.walls.length>1;
+const V=MULTI?{main:[[CX+L*0.15,2.1,DEP*0.98],[CX,0.95,DEP*0.3]],front:[[CX,1.5,DEP*1.05],[CX,1.3,0]],inside:[[CX,1.7,DEP*0.8],[CX,0.9,0.3]],close:[[CX+0.3,1.6,DEP*0.55],[CX-0.5,1.0,0.2]]}
+ :{main:[[CX+L*0.33,1.75,dist],[CX-0.2,1.2,0.2]],front:[[CX,1.45,dist+0.2],[CX,1.35,0]],inside:[[CX,1.6,Math.max(2.6,L*0.62)],[CX,1.05,0.2]],close:[[CX+0.3,1.55,1.5],[CX-0.4,1.0,0.2]]};
 let anim=null;
 function go(k,inst){const [p,t]=V[k];if(inst){cam.position.set(...p);ctl.target.set(...t);return}
  anim={t0:performance.now(),p0:cam.position.clone(),q0:ctl.target.clone(),p1:new THREE.Vector3(...p),q1:new THREE.Vector3(...t)}}
@@ -277,7 +330,7 @@ if(qi.get('ui')==='0'){for(const el of document.querySelectorAll('.ui,.top'))el.
 const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let down=null;
 cv.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});
 cv.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=cv.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);
- const hit=ray.intersectObjects(K.children,true).find(h=>h.object.userData.part);if(hit){const p=hit.object.userData.part;p.t=p.t>0.5?0:1}});
+ const hit=ray.intersectObjects(K0.children,true).find(h=>h.object.userData.part);if(hit){const p=hit.object.userData.part;p.t=p.t>0.5?0:1}});
 function size(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.fov=w<h?70:50;cam.updateProjectionMatrix()}
 addEventListener('resize',size);size();
 document.getElementById('load').remove();
